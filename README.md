@@ -28,3 +28,5 @@ DOI: 10.17632/m7xtkx7g5m.1. Licence: CC BY 4.0.
 `legacy/` holds an earlier rule-based Amazon scraper prototype, kept for reference.
 
 See PROBLEM.md for the project definition.
+
+Training data is mainly from European sources. Performance on Indian e-shops is evaluated separately and may differ.
