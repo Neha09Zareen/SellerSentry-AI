@@ -1,0 +1,45 @@
+{
+  "url": [
+    "domain_len",
+    "tld_len",
+    "has_www",
+    "n_digits",
+    "n_letters",
+    "n_dots",
+    "n_hyphens"
+  ],
+  "page": [
+    "pay_card",
+    "pay_moneyback",
+    "pay_cod",
+    "pay_crypto",
+    "has_logo",
+    "email_0",
+    "email_1",
+    "email_2",
+    "email_3"
+  ],
+  "ssl": [
+    "ssl_org_1",
+    "ssl_org_2",
+    "ssl_org_3",
+    "ssl_org_4",
+    "ssl_org_5",
+    "ssl_org_6",
+    "ssl_org_7",
+    "ssl_org_8",
+    "ssl_org_9",
+    "ssl_org_10",
+    "ssl_org_11"
+  ],
+  "domain_age": [
+    "domain_age_days",
+    "domain_hidden"
+  ],
+  "reputation": [
+    "has_trustpilot",
+    "trustpilot_score",
+    "has_sitejabber",
+    "in_tranco"
+  ]
+}
